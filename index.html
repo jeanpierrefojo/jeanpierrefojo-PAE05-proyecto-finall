@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Envíos Rápidos - Servicio de Mensajería Física</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+    </head>
+    <body>
+        <div class="sonido-minimal">
+            <input type="checkbox" id="activar-sonido" />
+            <label for="activar-sonido" style="margin:0;font-size:13px;color:#fff">Sonido</label>
+        </div>
+        <header>
+            <div class="contenedor navegacion">
+                <div class="marca">
+                    <img src="static/img/logo.png" alt="Envíos Rápidos" class="logo">
+                    <span>Envíos Rápidos</span>
+                </div>
+                <nav>
+                    <a href="#how">Cómo funciona</a>
+                    <a href="#services">Servicios</a>
+                    <a href="#contact">Solicitar recogida</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="contenedor">
+            <section class="principal">
+                <div>
+                    <h1>Mensajería rápida y segura para tus envíos físicos</h1>
+                    <p>Recogemos en tu domicilio, gestionamos el transporte y entregamos a destino con seguimiento en tiempo real y soporte 24/7. Tarificación transparente y tarifas por zona.</p>
+                    <div class="llamadas-accion">
+                        <a class="boton" href="#contact">Solicitar recogida</a>
+                        <a class="boton secundario" href="#services">Cotizar envío</a>
+                    </div>
+
+                    <div class="como-funciona" id="how">
+                        <div class="tarjeta paso">
+                            <div class="numero">
+                                <img src="static/img/logo-casa.png" alt="Solicita recogida" class="numero-imagen">
+                            </div>
+                            <div>Solicita recogida</div>
+                        </div>
+                        <div class="tarjeta paso">
+                            <div class="numero">
+                                <img src="static/img/logo-recoger.png" alt="Empaquetamos y recogemos" class="numero-imagen">
+                            </div>
+                            <div>Empaquetamos y recogemos</div>
+                        </div>
+                        <div class="tarjeta paso">
+                            <div class="numero">
+                                <img src="static/img/entrega.png" alt="Entregamos con seguimiento" class="numero-imagen">
+                            </div>
+                            <div>Entregamos con seguimiento</div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside id="contact">
+                    <div class="tarjeta">
+                        <h3>Solicita una recogida rápida</h3>
+                        <p class="atenuado pequeno" style="margin-top:8px">Rellena tus datos y nuestro equipo te contactará para coordinar.</p>
+                        <form id="formulario-recogida" style="margin-top:12px" action="#exito" method="get">
+                            <div class="grid-dos">
+                                <div>
+                                    <label for="f-nombre">Nombre</label>
+                                    <input id="f-nombre" name="nombre" class="form-control" required />
+                                </div>
+                                <div>
+                    <label for="f-telefono">Teléfono</label>
+                        <input id="f-telefono" name="telefono" class="form-control" required placeholder="3135610219" inputmode="numeric" pattern="3\\d{9}" minlength="10" maxlength="10" />
+                        <div class="campo-error" aria-hidden="true">Número inválido. Debe tener 10 dígitos y comenzar con '3' (ej. 3135610219).</div>
+                                </div>
+                            </div>
+                            <label for="f-direccion">Dirección de recogida</label>
+                            <input id="f-direccion" name="direccion" class="form-control" required />
+                            <label for="f-ciudad">Ciudad / Zona</label>
+                            <input id="f-ciudad" name="ciudad" class="form-control" />
+                            <label for="f-tipo">Tipo de paquete</label>
+                            <select id="f-tipo" name="tipo" class="form-control"><option>Documento</option><option>Paquete pequeño</option><option>Paquete grande</option></select>
+                            <label for="f-notas">Notas (opcional)</label>
+                            <textarea id="f-notas" name="notas" class="form-control" rows="3"></textarea>
+                            <div style="margin-top:10px;display:flex;gap:8px">
+                                <button class="boton" type="submit">Enviar solicitud</button>
+                                <button type="reset" class="boton secundario">Limpiar</button>
+                            </div>
+                        </form>
+
+                        <div id="exito"><div class="exito" style="margin-top:8px;color:green">Solicitud recibida (simulado). Pronto nos pondremos en contacto.</div></div>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="caracteristicas" id="services">
+                <div class="caracteristica tarjeta">
+                    <h4>Entrega express</h4>
+                    <p class="atenuado">Entregas en el mismo día en zonas urbanas.</p>
+                </div>
+                <div class="caracteristica tarjeta">
+                    <h4>Seguimiento en tiempo real</h4>
+                    <p class="atenuado">Cada envío con código y tracking actualizado.</p>
+                </div>
+                <div class="caracteristica tarjeta">
+                    <h4>Seguro opcional</h4>
+                    <p class="atenuado">Cobertura disponible para envíos de valor.</p>
+                </div>
+            </section>
+
+            <section style="margin-top:28px">
+                <div class="tarjeta">
+                    <h3>Testimonios</h3>
+                    <p style="color:#6d7880">"Rápidos y profesionales. Entregaron todo en perfectas condiciones." — María R.</p>
+                </div>
+            </section>
+
+            <section class="clientes" id="clientes" style="margin-top:22px">
+                <div class="tarjeta">
+                    <h3>Nuestros clientes</h3>
+                    <p class="atenuado pequeno" style="margin-top:6px">Confiados por marcas y negocios locales.</p>
+                    <div class="carousel" style="margin-top:12px;overflow:hidden">
+                        <div class="carousel-track">
+                            <a class="cliente carousel-item" href="https://instagram.com" target="_blank" rel="noreferrer">
+                                <img loading="lazy" src="static/img/instagram.jpg" alt="Instagram" class="cliente-logo">
+                                <div class="cliente-nombre">Instagram</div>
+                            </a>
+                            <a class="cliente carousel-item" href="https://mundoexpress-oficial.com" target="_blank" rel="noreferrer">
+                                <img loading="lazy" src="static/img/mundo.jpg" alt="Mundo Expres" class="cliente-logo">
+                                <div class="cliente-nombre">Mundo Expres</div>
+                            </a>
+                            <a class="cliente carousel-item" href="https://amazon.com" target="_blank" rel="noreferrer">
+                                <img loading="lazy" src="static/img/amazon.png" alt="Amazon" class="cliente-logo">
+                                <div class="cliente-nombre">Amazon</div>
+                            </a>
+                            <a class="cliente carousel-item" href="https://www.google.com/search?q=comercio+bogota" target="_blank" rel="noreferrer">
+                                <img loading="lazy" src="static/img/comercio-local.jpg" alt="Comercio Local" class="cliente-logo">
+                                <div class="cliente-nombre">Comercio Local</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="contenedor" style="display:flex;justify-content:space-between;align-items:center">
+                <div>© 2025 Envíos Rápidos</div>
+                <div style="color:#6d7880">
+                    Contacto: <a href="mailto:correoenvios@gmail.com">correoenvios@gmail.com</a>
+                    &nbsp;|&nbsp;
+                    <a href="templates/intermedio.html">Sobre nosotros</a>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            (function(){
+                const ctx = (window.AudioContext||window.webkitAudioContext) ? new (window.AudioContext||window.webkitAudioContext)() : null;
+                function beep(freq=880, dur=0.03){
+                    if(!ctx) return;
+                    const o = ctx.createOscillator();
+                    const g = ctx.createGain();
+                    o.type = 'sine'; o.frequency.value = freq;
+                    g.gain.value = 0.001;
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start();
+                    g.gain.exponentialRampToValueAtTime(0.08, ctx.currentTime + 0.001);
+                    g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+                    setTimeout(()=>{ try{o.stop()}catch(e){} }, dur*1000 + 5);
+                }
+
+                const checkbox = document.getElementById('activar-sonido');
+                const form = document.getElementById('formulario-recogida');
+                if(form && checkbox){
+                    form.addEventListener('keydown', (e)=>{
+                        if(!checkbox.checked) return;
+                        if(e.key.length === 1) beep(900, 0.03);
+                    });
+                    checkbox.addEventListener('change', ()=>{ if(ctx && ctx.state==='suspended') ctx.resume(); });
+                }
+            })();
+        </script>
+        
+        <script src="static/js/carousel.js"></script>
+    </body>
+</html>
